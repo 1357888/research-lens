@@ -1,0 +1,20 @@
+# Core ML & NLP
+sentence-transformers>=2.6.1
+scikit-learn>=1.4.0
+hdbscan>=0.8.33
+umap-learn>=0.5.6
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Topic modelling (optional but recommended)
+keybert>=0.8.3
+
+# Dashboard & Visualisation
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# PDF extraction (optional)
+pymupdf>=1.24.0
+
+# Utilities
+tqdm>=4.66.0
